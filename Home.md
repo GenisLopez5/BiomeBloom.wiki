@@ -26,4 +26,4 @@ pub struct DAtom {
 | Numeric tag | Color   |
 |-------------|---------|
 |           0 | Black   |
-|           1 | Ant: Sand color |
+|           1 | TODO: Ant color |
