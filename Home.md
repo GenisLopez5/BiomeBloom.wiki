@@ -12,18 +12,18 @@ pub struct DAtom {
 
 ## Rules
 
-- Sand: If there's an air/empty pixel below it, fall to it
+- Ant: If the pixel to its bottom is Nothing, walk to it
 
 ## Entity tags
 
 | Numeric tag | Entity  |
 |-------------|---------|
 |           0 | Nothing |
-|           1 | Sand    |
+|           1 | Ant    |
 
 
 ## Color list
 | Numeric tag | Color   |
 |-------------|---------|
 |           0 | Black   |
-|           1 | TODO: Sand color |
+|           1 | Ant: Sand color |
