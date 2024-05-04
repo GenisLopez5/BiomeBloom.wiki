@@ -1,14 +1,24 @@
 # BiomeBloom spec
 
 ## Protocol
+Recordem que `int` vols dir 64 bits!!
+
 - DAtom:
-```rs
-[repr(C)]
-pub struct DAtom {
-    material: u64,
-    obsolete: bool,
-}
+```C
+struct DAtom {
+    int material;
+    bool obsolete;
+};
 ```
+- MouseInfo:
+```C
+struct MouseInfo {
+  int posx;
+  int posy;
+  bool clicked;
+};
+```
+
 
 ## Rules
 
