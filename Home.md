@@ -32,6 +32,7 @@ struct MouseInfo {
 |           0 | Nothing |
 |           1 | Ant     |
 |           2 | TNT     |
+|           3 | Fire    |
 
 
 ## Color list
@@ -39,3 +40,5 @@ struct MouseInfo {
 |-------------|---------|
 |           0 | Black   |
 |           1 | TODO: Ant color |
+|           2 | TNT     |
+|           3 | Fire    |
