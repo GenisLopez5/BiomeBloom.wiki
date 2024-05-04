@@ -34,6 +34,9 @@ struct MouseInfo {
 |           1 | Ant     |
 |           2 | TNT     |
 |           3 | Fire    |
+|           4 | Water   |
+|           5 | Lava    |
+|           6 | Rock    |
 
 
 ## Color list
