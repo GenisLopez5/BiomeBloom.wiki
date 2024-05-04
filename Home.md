@@ -1,7 +1,7 @@
 # BiomeBloom spec
 
 ## Protocol
-Recordem que `int` vols dir 64 bits!!
+Recordem que `int` vols dir 64 bits!
 
 - DAtom:
 ```C
@@ -23,13 +23,15 @@ struct MouseInfo {
 ## Rules
 
 - Ant: If the pixel to its bottom is Nothing, walk to it
+- TNT: If ant is neighbor, turn all of its neighbors and itself into Nothing 
 
 ## Entity tags
 
 | Numeric tag | Entity  |
 |-------------|---------|
 |           0 | Nothing |
-|           1 | Ant    |
+|           1 | Ant     |
+|           2 | TNT     |
 
 
 ## Color list
