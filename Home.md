@@ -43,3 +43,10 @@ struct MouseInfo {
 |           1 | TODO: Ant color |
 |           2 | TNT     |
 |           3 | Fire    |
+
+## Bugs
+` thread '<unnamed>' panicked at src/lib.rs:123:21:
+index out of bounds: the len is 1200 but the index is 1203
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+fatal runtime error: failed to initiate panic, error 5
+Aborted (core dumped)`
