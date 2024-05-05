@@ -49,12 +49,3 @@ struct MouseInfo {
 |           4 | Formiga |
 
 
-
-## Color list
-| Numeric tag | Color   |
-|-------------|---------|
-|           0 | Black   |
-|           1 | TODO: Ant color |
-|           2 | TNT     |
-|           3 | Fire    |
-
