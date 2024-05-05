@@ -32,7 +32,7 @@ struct MouseInfo {
 - Aigua: 
     - baixa
 - Formiga: 
-    - es mou cap a una terra contigua
+    - es mou cap a una terra que vegi, randomly
     - si no hi ha terra al voltant mor
 
 
