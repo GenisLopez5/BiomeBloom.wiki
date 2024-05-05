@@ -23,8 +23,19 @@ struct MouseInfo {
 
 ## Rules
 
-- Ant: If the pixel to its bottom is Nothing, walk to it
-- TNT: If ant is neighbor, turn all of its neighbors and itself into Nothing 
+- Terra no fa res
+- Herba: 
+si toca terra la terra passa a ser Herba
+- Foc: 
+si toca herba (no en diagonal) la xafa
+si al voltant (no en diagonal) no te cap herba es mor (es torna terra)
+- Aigua: baixa
+- Formiga: 
+es mou cap a una terra contigua
+si no hi ha terra al voltant mor
+
+
+
 
 ## Entity tags
 
