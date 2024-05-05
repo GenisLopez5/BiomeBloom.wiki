@@ -42,10 +42,10 @@ struct MouseInfo {
 
 | Numeric tag | Entity  |
 |-------------|---------|
-|           0 | Terra   |
-|           1 | Herba   |
-|           2 | Foc     |
-|           3 | Aigua   |
-|           4 | Formiga |
+|           0 | Dirt   |
+|           1 | Grass   |
+|           2 | Fire   |
+|           3 | Water   |
+|           4 | Ant |
 
 
