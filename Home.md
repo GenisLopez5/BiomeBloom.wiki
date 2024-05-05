@@ -37,6 +37,9 @@ struct MouseInfo {
 |           4 | Water   |
 |           5 | Lava    |
 |           6 | Rock    |
+|           7 | XXXX    |
+|           8 | XXXX    |
+|           9 | Burnt   |
 
 
 ## Color list
