@@ -1,7 +1,7 @@
 # BiomeBloom spec
 
 ## Protocol
-Recordem que `int` vols dir 64 bits!
+Keep in mind that `int` means 64 bits!
 
 - DAtom:
 ```C
@@ -23,17 +23,17 @@ struct MouseInfo {
 
 ## Rules
 
-- Terra no fa res
-- Herba: 
-    - si toca terra la terra passa a ser Herba
-- Foc: 
-    - si toca herba (no en diagonal) la xafa
-    - si al voltant (no en diagonal) no te cap herba es mor (es torna terra)
-- Aigua: 
-    - baixa
-- Formiga: 
-    - es mou cap a una terra que vegi, randomly
-    - si no hi ha terra al voltant mor
+- Dirt: Doesn't do anything
+- Grass: 
+    - If there's some `n` dirt adjacent to it, one of these `n` will randomly become grass
+- Fire: 
+    - Spreads to adjacent grass
+    - If it's not adjacent to any grass, it dies out
+- Water: 
+    - Rolls down hill, following the height map
+- Ant: 
+    - Moves randomly to an adjacent dirt block
+    - Dies if there's no adjacent dirt block
 
 
 
