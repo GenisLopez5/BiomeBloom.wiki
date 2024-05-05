@@ -42,16 +42,12 @@ struct MouseInfo {
 
 | Numeric tag | Entity  |
 |-------------|---------|
-|           0 | Nothing |
-|           1 | Ant     |
-|           2 | TNT     |
-|           3 | Fire    |
-|           4 | Water   |
-|           5 | Lava    |
-|           6 | Rock    |
-|           7 | XXXX    |
-|           8 | XXXX    |
-|           9 | Burnt   |
+|           0 | Terra   |
+|           1 | Herba   |
+|           2 | Foc     |
+|           3 | Aigua   |
+|           4 | Formiga |
+
 
 
 ## Color list
