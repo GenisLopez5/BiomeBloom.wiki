@@ -25,14 +25,15 @@ struct MouseInfo {
 
 - Terra no fa res
 - Herba: 
-si toca terra la terra passa a ser Herba
+    - si toca terra la terra passa a ser Herba
 - Foc: 
-si toca herba (no en diagonal) la xafa
-si al voltant (no en diagonal) no te cap herba es mor (es torna terra)
-- Aigua: baixa
+    - si toca herba (no en diagonal) la xafa
+    - si al voltant (no en diagonal) no te cap herba es mor (es torna terra)
+- Aigua: 
+    - baixa
 - Formiga: 
-es mou cap a una terra contigua
-si no hi ha terra al voltant mor
+    - es mou cap a una terra contigua
+    - si no hi ha terra al voltant mor
 
 
 
